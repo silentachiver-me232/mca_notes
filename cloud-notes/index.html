@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unit 1: Introduction to Cloud Computing — Notes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Playfair+Display:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="ruled-on">
+  <header class="toolbar" role="banner">
+    <div class="toolbar-left">
+      <a href="#index-page" class="brand-btn" title="Jump to Index">Unit 1 Notes</a>
+      <span class="course-tag">Fundamentals of Cloud Computing</span>
+    </div>
+
+    <div class="toolbar-center">
+      <div class="search-wrap">
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Search notes (e.g. Docker, IaaS, Grid, Elasticity)..."
+          aria-label="Search notes"
+        />
+        <span id="searchCount" class="search-count" aria-live="polite"></span>
+      </div>
+    </div>
+
+    <div class="toolbar-right">
+      <button id="toggleRuledBtn" class="tool-btn" type="button" aria-pressed="true">
+        Ruled Lines: ON
+      </button>
+      <button id="toggleThemeBtn" class="tool-btn" type="button" aria-pressed="false">
+        Dark Mode
+      </button>
+      <button id="printBtn" class="tool-btn" type="button">
+        Print
+      </button>
+    </div>
+  </header>
+
+  <nav class="quick-nav" aria-label="Unit 1 Sections">
+    <a href="#index-page">Index</a>
+    <a href="#sec-1-1">1.1 Intro</a>
+    <a href="#sec-1-2">1.2 Cloud vs Cluster vs Grid</a>
+    <a href="#sec-1-3">1.3 Characteristics &amp; Pros/Cons</a>
+    <a href="#sec-1-4">1.4 Dockers</a>
+    <a href="#sec-1-5">1.5 Containers</a>
+    <a href="#sec-1-6">1.6 PYQ</a>
+  </nav>
+
+  <main class="notebook-container">
+    <!-- PAGE 1: COVER / INDEX -->
+    <section id="index-page" class="notebook-page cover-page" aria-labelledby="unit-title">
+      <div class="unit-banner">
+        <span class="unit-label">U N I T</span>
+        <div class="unit-badge">1</div>
+        <h1 id="unit-title" class="unit-title">Introduction to Cloud Computing</h1>
+      </div>
+
+      <h2 class="section-heading">◀ Index ▶</h2>
+
+      <div class="table-wrap">
+        <table class="index-table">
+          <thead>
+            <tr>
+              <th>Sr.No.</th>
+              <th>Contents</th>
+              <th>Page No.</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1.1</td>
+              <td><a href="#sec-1-1" class="jump-link">Introduction to Cloud Computing</a></td>
+              <td><a href="#sec-1-1" class="jump-link">3 - 5</a></td>
+            </tr>
+            <tr>
+              <td>1.2</td>
+              <td><a href="#sec-1-2" class="jump-link">Cloud Computing vs. Cluster Computing vs. Grid Computing</a></td>
+              <td><a href="#sec-1-2" class="jump-link">6 - 8</a></td>
+            </tr>
+            <tr>
+              <td>1.3</td>
+              <td><a href="#sec-1-3" class="jump-link">Characteristics, Pros and Cons of Cloud</a></td>
+              <td><a href="#sec-1-3" class="jump-link">9 - 12</a></td>
+            </tr>
+            <tr>
+              <td>1.4</td>
+              <td><a href="#sec-1-4" class="jump-link">Introduction to Dockers</a></td>
+              <td><a href="#sec-1-4" class="jump-link">13 - 15</a></td>
+            </tr>
+            <tr>
+              <td>1.5</td>
+              <td><a href="#sec-1-5" class="jump-link">Introduction to Container</a></td>
+              <td><a href="#sec-1-5" class="jump-link">16 - 19</a></td>
+            </tr>
+            <tr>
+              <td>1.6</td>
+              <td><a href="#sec-1-6" class="jump-link">PYQ</a></td>
+              <td><a href="#sec-1-6" class="jump-link">20 - 22</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="index-caption">Click on the page number to directly jump to that page.</p>
+
+      <!-- PAGE 2: TOPIC QUESTIONS OVERVIEW -->
+      <div class="questions-overview">
+        <h3 class="sub-heading">1.3 Characteristics, Pros and Cons of Cloud — Questions Overview</h3>
+        <ul class="question-list">
+          <li>
+            <a href="#sec-1-3" class="jump-link">Define Cloud Computing and its characteristics.</a>
+            <span class="badge badge-extra">Extra</span>
+          </li>
+          <li>
+            <a href="#sec-1-6" class="jump-link">Compare IAAS, PAAS, and SAAS service models.</a>
+            <span class="badge badge-pyq">Previous Year Question</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECTION 1.1: PAGES 3-5 -->
+    <article id="sec-1-1" class="notebook-page note-section" data-section="1.1 Introduction to Cloud Computing">
+      <div class="page-meta">1.1 • Pages 3 – 5</div>
+      <h2 class="section-heading">◀ Introduction to Cloud Computing ▶</h2>
+
+      <p class="ink-blue">
+        Cloud Computing is a technology that delivers computing resources such as servers, storage, databases,
+        networking, software, and analytics through the internet (“the cloud”) on a pay-as-you-use basis.
+      </p>
+      <p class="ink-blue">
+        Instead of purchasing and maintaining physical hardware and software, users can rent resources from cloud
+        providers such as Amazon Web Services (AWS), Microsoft Azure, or Google Cloud.
+      </p>
+
+      <h3 class="ink-label">Characteristics:</h3>
+      <ul class="ink-list">
+        <li><strong class="ink-label">On-Demand Service:</strong> Resources are available whenever needed.</li>
+        <li><strong class="ink-label">Broad Network Access:</strong> Services can be accessed from any device through the internet.</li>
+        <li><strong class="ink-label">Resource Pooling:</strong> Resources are shared among multiple users.</li>
+        <li><strong class="ink-label">Elasticity:</strong> Resources can be scaled up or down as per demand.</li>
+        <li><strong class="ink-label">Measured Service:</strong> Users pay only for the resources they consume.</li>
+      </ul>
+
+      <h3 class="ink-label">Types of Cloud:</h3>
+      <ul class="ink-list">
+        <li><strong class="ink-label">Public Cloud</strong> - Services provided to the general public (e.g., AWS, Google Cloud).</li>
+        <li><strong class="ink-label">Private Cloud</strong> - Dedicated to a single organization.</li>
+        <li><strong class="ink-label">Hybrid Cloud</strong> - Combination of public and private cloud.</li>
+        <li><strong class="ink-label">Community Cloud</strong> - Shared by organizations with similar requirements.</li>
+      </ul>
+
+      <h3 class="ink-label">Cloud Service Models:</h3>
+      <ol class="ink-ordered">
+        <li>
+          <strong class="ink-label">Infrastructure as a Service (IaaS):</strong>
+          <ul class="ink-list">
+            <li>Provides virtual servers, storage, and networking.</li>
+            <li>Users control the operating system and applications.</li>
+            <li><strong class="ink-label">Example:</strong> AWS EC2.</li>
+          </ul>
+        </li>
+        <li>
+          <strong class="ink-label">Platform as a Service (PaaS):</strong>
+          <ul class="ink-list">
+            <li>Provides a platform for developers to build and deploy applications.</li>
+            <li>Users manage applications, while the provider manages hardware and operating system.</li>
+            <li><strong class="ink-label">Example:</strong> Google App Engine, Microsoft Azure App Service.</li>
+          </ul>
+        </li>
+        <li>
+          <strong class="ink-label">Software as a Service (SaaS):</strong>
+          <ul class="ink-list">
+            <li>Provides ready-to-use software applications over the internet.</li>
+            <li>Users simply access the application without worrying about installation or maintenance.</li>
+          </ul>
+        </li>
+      </ol>
+
+      <h3 class="ink-label">Advantages:</h3>
+      <ul class="ink-list">
+        <li>Reduces cost as no need to buy hardware.</li>
+        <li>Scalability and flexibility.</li>
+        <li>Global access at any time.</li>
+        <li>High reliability and availability.</li>
+        <li>Automatic updates of software and services.</li>
+      </ul>
+
+      <h3 class="ink-label">Disadvantages:</h3>
+      <ul class="ink-list">
+        <li>Security and privacy concerns.</li>
+        <li>Dependence on internet connectivity.</li>
+        <li>Limited control over underlying infrastructure.</li>
+      </ul>
+
+      <h3 class="ink-label">Real-Life Examples:</h3>
+      <ul class="ink-list">
+        <li>Gmail, Google Drive: SaaS</li>
+        <li>AWS EC2: IaaS</li>
+        <li>Microsoft Azure App Service: PaaS</li>
+      </ul>
+
+      <p class="ink-blue summary-para">
+        Cloud computing is a modern way of delivering services over the internet, offering cost-effective, scalable, and
+        reliable solutions without heavy infrastructure investment. With service models like IaaS, PaaS, and SaaS, and
+        deployment options such as public, private, and hybrid clouds, it provides flexibility for different needs.
+        Despite concerns like security and internet dependency, its benefits make it a widely adopted technology in
+        today’s digital era.
+      </p>
+    </article>
+
+    <!-- SECTION 1.2: PAGES 6-8 -->
+    <article id="sec-1-2" class="notebook-page note-section" data-section="1.2 Cloud Computing vs. Cluster Computing vs. Grid Computing">
+      <div class="page-meta">1.2 • Pages 6 – 8</div>
+      <h2 class="section-heading">◀ Cloud Computing vs. Cluster Computing vs. Grid Computing ▶</h2>
+
+      <h3 class="ink-label">1. Cloud Computing</h3>
+      <ul class="ink-list">
+        <li>Cloud computing is a technology that delivers computing services like servers, storage, databases, software, and networking over the internet (“the cloud”).</li>
+        <li>It allows users to access and use IT resources on demand without owning or managing physical infrastructure.</li>
+      </ul>
+      <p class="ink-label sub-label">Key Points:</p>
+      <ul class="ink-list">
+        <li>It follows a pay-as-you-go model.</li>
+        <li>Managed by cloud service providers (like AWS, Google Cloud, Microsoft Azure).</li>
+        <li>Provides services through models such as IaaS, PaaS, SaaS.</li>
+        <li>Offers high scalability, flexibility, and accessibility from anywhere.</li>
+      </ul>
+      <p class="ink-label sub-label">Example:</p>
+      <ul class="ink-list">
+        <li>Using Google Drive, Amazon Web Services (AWS), or Microsoft Azure.</li>
+      </ul>
+
+      <h3 class="ink-label">2. Cluster Computing</h3>
+      <ul class="ink-list">
+        <li>Cluster computing connects a group of computers (called nodes) that work together as a single system to perform tasks.</li>
+        <li>All computers are located in the same place and connected through a high-speed local network.</li>
+      </ul>
+      <p class="ink-label sub-label">Key Points:</p>
+      <ul class="ink-list">
+        <li>Each node (computer) works on part of a task.</li>
+        <li>Managed as a single unit.</li>
+        <li>Used for high-performance computing (HPC) and data processing.</li>
+        <li>Requires all computers to have similar hardware and software configuration.</li>
+      </ul>
+      <p class="ink-label sub-label">Example:</p>
+      <ul class="ink-list">
+        <li>A university research lab connecting 10 computers to simulate weather data.</li>
+      </ul>
+
+      <h3 class="ink-label">3. Grid Computing</h3>
+      <ul class="ink-list">
+        <li>Grid computing combines resources from different locations (even across the world) to solve large problems that require a lot of computing power.</li>
+        <li>It uses distributed resources connected over the internet.</li>
+      </ul>
+      <p class="ink-label sub-label">Key Points:</p>
+      <ul class="ink-list">
+        <li>Different organizations share resources.</li>
+        <li>Used for scientific or research-based applications.</li>
+        <li>Resources are heterogeneous (different systems and hardware).</li>
+        <li>Coordination is done through middleware software.</li>
+      </ul>
+      <p class="ink-label sub-label">Example:</p>
+      <ul class="ink-list">
+        <li>SETI@home project (where computers worldwide analyze radio signals to search for extraterrestrial life).</li>
+      </ul>
+
+      <h3 class="ink-label">Comparison Table:</h3>
+      <div class="table-wrap">
+        <table class="notes-table">
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Cloud Computing</th>
+              <th>Cluster Computing</th>
+              <th>Grid Computing</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Basic Idea</strong></td>
+              <td>Provides computing services via the internet</td>
+              <td>Group of computers working as one system</td>
+              <td>Distributed systems connected globally to solve large problems</td>
+            </tr>
+            <tr>
+              <td><strong>Resource Location</strong></td>
+              <td>Centralized (managed by provider)</td>
+              <td>Local (same place/network)</td>
+              <td>Distributed (different locations)</td>
+            </tr>
+            <tr>
+              <td><strong>Ownership</strong></td>
+              <td>Managed by cloud provider</td>
+              <td>Owned by one organization</td>
+              <td>Shared among multiple organizations</td>
+            </tr>
+            <tr>
+              <td><strong>Scalability</strong></td>
+              <td>Highly scalable (automatic scaling)</td>
+              <td>Limited scalability</td>
+              <td>Scalable but depends on resource availability</td>
+            </tr>
+            <tr>
+              <td><strong>Resource Type</strong></td>
+              <td>Virtualized</td>
+              <td>Physical</td>
+              <td>Heterogeneous (different systems)</td>
+            </tr>
+            <tr>
+              <td><strong>Accessibility</strong></td>
+              <td>Accessible via internet</td>
+              <td>Accessible locally</td>
+              <td>Accessible via internet</td>
+            </tr>
+            <tr>
+              <td><strong>Cost Model</strong></td>
+              <td>Pay-as-you-go</td>
+              <td>Fixed cost (owned infrastructure)</td>
+              <td>Usually free/shared resources</td>
+            </tr>
+            <tr>
+              <td><strong>Example</strong></td>
+              <td>AWS, Google Cloud</td>
+              <td>Beowulf Cluster</td>
+              <td>SETI@home, BOINC</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="ink-label">Summary:</h3>
+      <ul class="ink-list">
+        <li>Cloud Computing focuses on on-demand services via the internet with easy scalability and management.</li>
+        <li>Cluster Computing provides high performance by connecting multiple local computers as one.</li>
+        <li>Grid Computing uses distributed global resources to solve complex scientific problems.</li>
+      </ul>
+    </article>
+
+    <!-- SECTION 1.3: PAGES 9-12 -->
+    <article id="sec-1-3" class="notebook-page note-section" data-section="1.3 Characteristics, Pros and Cons of Cloud">
+      <div class="page-meta">1.3 • Pages 9 – 12</div>
+      <h2 class="section-heading">◀ Characteristics, Pros and Cons of Cloud ▶</h2>
+
+      <p class="qa-question"><strong class="ink-label">Q. Define Cloud Computing and its characteristics.</strong></p>
+      <p class="qa-ans"><strong class="ink-label">Ans:-</strong></p>
+
+      <h3 class="ink-label">Characteristics of Cloud Computing</h3>
+      <p class="ink-blue">
+        Cloud computing has several important features that make it powerful, flexible, and easy to use. These
+        characteristics make it different from traditional computing systems.
+      </p>
+
+      <ol class="ink-ordered">
+        <li>
+          <strong class="ink-label">On-demand Self-Service</strong>
+          <ul class="ink-list">
+            <li>Users can access computing resources (like servers, storage, or applications) whenever they need, without contacting the service provider.</li>
+            <li><strong class="ink-label">Example:</strong> Creating a new virtual server instantly on AWS or Azure.</li>
+          </ul>
+        </li>
+        <li>
+          <strong class="ink-label">Broad Network Access</strong>
+          <ul class="ink-list">
+            <li>Cloud services are available through the internet and can be used on any device such as computers, tablets, or mobile phones.</li>
+            <li><strong class="ink-label">Example:</strong> Accessing Google Drive from any device using the internet.</li>
+          </ul>
+        </li>
+        <li>
+          <strong class="ink-label">Resource Pooling</strong>
+          <ul class="ink-list">
+            <li>The cloud provider uses shared resources (servers, storage, networks) to serve many users at the same time.</li>
+            <li>Resources are dynamically assigned and reassigned according to user demand.</li>
+            <li><strong class="ink-label">Example:</strong> Multiple users accessing the same cloud data center resources.</li>
+          </ul>
+        </li>
+        <li>
+          <strong class="ink-label">Rapid Elasticity (Scalability)</strong>
+          <ul class="ink-list">
+            <li>Cloud resources can automatically increase or decrease based on demand.</li>
+            <li><strong class="ink-label">Example:</strong> During a festival sale, an online shopping website can add more servers to handle heavy traffic.</li>
+          </ul>
+        </li>
+        <li>
+          <strong class="ink-label">Measured Service</strong>
+          <ul class="ink-list">
+            <li>Cloud usage is monitored and billed based on how much resource is consumed.</li>
+            <li>Users pay only for what they actually use.</li>
+            <li><strong class="ink-label">Example:</strong> Paying for 100 GB of cloud storage instead of buying an entire server.</li>
+          </ul>
+        </li>
+        <li>
+          <strong class="ink-label">Multi-tenancy</strong>
+          <ul class="ink-list">
+            <li>Multiple users share the same physical infrastructure securely.</li>
+            <li>Each user’s data and applications remain isolated from others.</li>
+            <li>This helps in better resource utilization and cost reduction.</li>
+          </ul>
+        </li>
+        <li>
+          <strong class="ink-label">High Availability and Reliability</strong>
+          <ul class="ink-list">
+            <li>Cloud systems are designed to run continuously with automatic backup and recovery.</li>
+            <li>Even if one server fails, services continue without interruption.</li>
+          </ul>
+        </li>
+      </ol>
+
+      <h3 class="ink-label">Advantages (Pros) of Cloud Computing</h3>
+      <ol class="ink-ordered ink-blue-items">
+        <li><strong class="ink-label">Cost Efficiency:</strong> No need to buy or maintain expensive hardware. Users pay only for what they use (Pay-as-you-go model).</li>
+        <li><strong class="ink-label">Scalability:</strong> Cloud resources can be expanded or reduced easily according to workload.</li>
+        <li><strong class="ink-label">Accessibility:</strong> Data and applications can be accessed anytime and from anywhere using the internet.</li>
+        <li><strong class="ink-label">Maintenance-Free:</strong> Cloud providers manage all updates, security patches, and backups.</li>
+        <li><strong class="ink-label">Reliability and Disaster Recovery:</strong> Data is stored in multiple servers or locations to prevent data loss during failure.</li>
+        <li><strong class="ink-label">Flexibility:</strong> Users can choose different service models such as IaaS, PaaS, or SaaS depending on their needs.</li>
+        <li><strong class="ink-label">Collaboration:</strong> Multiple users can work together on shared documents or projects in real time. <strong class="ink-label">Example:</strong> Google Workspace or Microsoft 365.</li>
+      </ol>
+
+      <h3 class="ink-label">Disadvantages (Cons) of Cloud Computing</h3>
+      <ol class="ink-ordered ink-blue-items">
+        <li><strong class="ink-label">Internet Dependency:</strong> Cloud services require a continuous and stable internet connection. Without internet, access to resources becomes difficult.</li>
+        <li><strong class="ink-label">Security and Privacy Issues:</strong> Data stored on third-party servers can raise privacy and security concerns.</li>
+        <li><strong class="ink-label">Limited Control:</strong> Users have less control over cloud infrastructure since it is managed by the service provider.</li>
+        <li><strong class="ink-label">Downtime or Service Outage:</strong> Sometimes cloud services may face downtime or become temporarily unavailable.</li>
+        <li><strong class="ink-label">Hidden Costs:</strong> Extra services like data transfer or storage expansion can increase the total cost.</li>
+        <li><strong class="ink-label">Data Transfer Issues:</strong> Uploading or downloading large amounts of data can be slow and expensive.</li>
+      </ol>
+
+      <p class="ink-blue summary-para">
+        Cloud computing provides flexibility, scalability, and cost savings for individuals and organizations. However, it
+        depends heavily on internet connectivity and the reliability of the service provider. When used properly, it
+        becomes a highly efficient and reliable computing solution for modern technology needs.
+      </p>
+    </article>
+
+    <!-- SECTION 1.4: PAGES 13-15 -->
+    <article id="sec-1-4" class="notebook-page note-section" data-section="1.4 Introduction to Dockers">
+      <div class="page-meta">1.4 • Pages 13 – 15</div>
+      <h2 class="section-heading">◀ Introduction to Dockers ▶</h2>
+
+      <p class="ink-blue">
+        Docker is an open-source platform that allows developers to build, package, and run applications easily using
+        containers. It helps to make sure that an application works the same way in every environment - whether it’s a
+        developer’s computer, a test server, or a cloud system. Docker helps to develop once and run anywhere.
+      </p>
+
+      <h3 class="ink-label">Purpose:</h3>
+      <ul class="ink-list">
+        <li>The main purpose of Docker is to solve the problem of “it works on my computer but not on yours.”</li>
+        <li>This happens because different systems have different configurations.</li>
+        <li>Docker avoids this issue by packaging everything an application needs into one portable unit (a container).</li>
+      </ul>
+
+      <h3 class="ink-label">Key Idea:</h3>
+      <ul class="ink-list">
+        <li>Before Docker, developers used virtual machines (VMs) to create isolated environments.</li>
+        <li>But VMs are heavy and take more memory and time to start.</li>
+        <li>Docker uses containers, which are lightweight and fast, because they share the same operating system kernel.</li>
+      </ul>
+
+      <h3 class="ink-label">Why Docker is Important:</h3>
+      <ul class="ink-list">
+        <li>It makes application deployment faster and easier.</li>
+        <li>It saves system resources compared to virtual machines.</li>
+        <li>It allows developers and companies to build, test, and run applications consistently across different environments.</li>
+        <li>It supports DevOps and Continuous Integration/Continuous Deployment (CI/CD) processes.</li>
+      </ul>
+
+      <h3 class="ink-label">Docker Terminologies:</h3>
+      <p class="ink-blue">
+        To understand Docker properly, it is important to know some basic terms (terminologies) used in Docker. These
+        terms describe different parts and processes of the Docker system.
+      </p>
+      <ol class="ink-ordered ink-blue-items">
+        <li><strong class="ink-label">Docker Engine:</strong> Main part of Docker that runs and manages containers. It includes the Docker Daemon, Client, and API.</li>
+        <li><strong class="ink-label">Docker Image:</strong> A template used to create containers. It contains the application code and all dependencies.</li>
+        <li><strong class="ink-label">Docker Container:</strong> A running instance of a Docker image. It is isolated, lightweight, and runs the application.</li>
+        <li><strong class="ink-label">Dockerfile:</strong> A text file with instructions to build a Docker image.</li>
+        <li><strong class="ink-label">Docker Hub:</strong> A cloud-based registry where Docker images are stored and shared.</li>
+        <li><strong class="ink-label">Docker Compose:</strong> A tool to run multiple containers together using a YAML configuration file.</li>
+        <li><strong class="ink-label">Docker Registry:</strong> A storage system for Docker images. Example: Docker Hub or private registries.</li>
+        <li><strong class="ink-label">Docker Volume:</strong> Used to store and save data created by containers.</li>
+        <li><strong class="ink-label">Docker Network:</strong> Allows communication between containers or with external systems.</li>
+        <li><strong class="ink-label">Docker Swarm:</strong> A container orchestration tool that manages multiple Docker hosts as one cluster.</li>
+      </ol>
+
+      <h3 class="ink-label">Example:</h3>
+      <ul class="ink-list">
+        <li>Suppose a developer builds an application that needs Python 3.10, Flask, and MySQL.</li>
+        <li>With Docker, all these components can be packed together in one container.</li>
+        <li>Anyone can run this container on any computer - and it will work exactly the same way.</li>
+      </ul>
+
+      <p class="ink-blue summary-para">
+        Docker is a modern tool that helps developers create and run applications efficiently in isolated environments
+        called containers. It improves speed, reliability, and portability in software development and is widely used in
+        cloud computing and DevOps.
+      </p>
+    </article>
+
+    <!-- SECTION 1.5: PAGES 16-19 -->
+    <article id="sec-1-5" class="notebook-page note-section" data-section="1.5 Introduction to Container">
+      <div class="page-meta">1.5 • Pages 16 – 19</div>
+      <h2 class="section-heading">◀ Introduction to Container ▶</h2>
+
+      <p class="ink-blue">
+        A container is a lightweight, standalone, and executable package that contains everything an application needs to
+        run — including:
+      </p>
+      <ul class="ink-list">
+        <li>Application code</li>
+        <li>Runtime environment</li>
+        <li>Libraries</li>
+        <li>Dependencies</li>
+        <li>Configuration files</li>
+      </ul>
+      <p class="ink-blue">
+        Unlike traditional applications, containers run the same way on any system, regardless of differences in the host
+        environment. A container is like a “package” that carries your application and everything it needs, so it works
+        anywhere.
+      </p>
+
+      <h3 class="ink-label">Why Containers are Used:</h3>
+      <ul class="ink-list">
+        <li><strong class="ink-label">Solve the “works on my system” problem:</strong> Ensures applications behave the same on development, testing, and production systems.</li>
+        <li><strong class="ink-label">Lightweight alternative to Virtual Machines (VMs):</strong> Containers share the host operating system’s kernel, so they use less memory and start faster.</li>
+        <li><strong class="ink-label">Simplifies deployment:</strong> Developers can easily move applications across systems or cloud environments.</li>
+      </ul>
+
+      <h3 class="ink-label">Key Features of Containers:</h3>
+      <ol class="ink-ordered ink-blue-items">
+        <li><strong class="ink-label">Isolation:</strong> Containers run independently without affecting other containers or the host system.</li>
+        <li><strong class="ink-label">Portability:</strong> Containers can run on any platform that supports container technology.</li>
+        <li><strong class="ink-label">Lightweight:</strong> They share the OS kernel, so they are smaller and faster than virtual machines.</li>
+        <li><strong class="ink-label">Consistency:</strong> Applications run consistently in every environment.</li>
+        <li><strong class="ink-label">Resource Efficiency:</strong> Multiple containers can run on the same host without heavy resource usage.</li>
+      </ol>
+
+      <h3 class="ink-label">Advantages of Containers:</h3>
+      <ol class="ink-ordered ink-blue-items">
+        <li><strong class="ink-label">Portability:</strong> Containers can run on any system or cloud environment that supports container technology. <em>Example: A container built on a developer’s laptop runs the same on a cloud server.</em></li>
+        <li><strong class="ink-label">Lightweight:</strong> Containers share the host operating system kernel, so they are smaller and start faster than virtual machines.</li>
+        <li><strong class="ink-label">Isolation:</strong> Applications inside containers run independently without interfering with other containers or the host system.</li>
+        <li><strong class="ink-label">Consistency Across Environments:</strong> Containers ensure that applications behave the same way in development, testing, and production.</li>
+      </ol>
+
+      <h3 class="ink-label">Disadvantages of Containers:</h3>
+      <ol class="ink-ordered ink-blue-items">
+        <li><strong class="ink-label">Limited Isolation Compared to VMs:</strong> Containers share the host OS kernel, so security is not as strong as full virtual machines.</li>
+        <li><strong class="ink-label">Complexity in Management:</strong> Managing many containers across multiple systems can be challenging without orchestration tools like Docker Swarm or Kubernetes.</li>
+        <li><strong class="ink-label">Persistent Data Management:</strong> Containers are ephemeral by default, so managing data persistence requires extra setup (like volumes).</li>
+        <li><strong class="ink-label">Compatibility with Legacy Applications:</strong> Some older applications may not run well in containers without modification.</li>
+      </ol>
+
+      <h3 class="ink-label">Components of a Container:</h3>
+      <div class="table-wrap">
+        <table class="notes-table">
+          <thead>
+            <tr>
+              <th>Component</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Application Code</strong></td>
+              <td>The actual software or program to run.</td>
+            </tr>
+            <tr>
+              <td><strong>Runtime</strong></td>
+              <td>The environment required for the application (e.g., Python, Java).</td>
+            </tr>
+            <tr>
+              <td><strong>Libraries &amp; Dependencies</strong></td>
+              <td>Necessary files and packages for the app to work.</td>
+            </tr>
+            <tr>
+              <td><strong>Configuration</strong></td>
+              <td>Settings needed to configure the application.</td>
+            </tr>
+            <tr>
+              <td><strong>Container Engine</strong></td>
+              <td>Software (like Docker) that runs and manages the container.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="ink-label">Example:</h3>
+      <ul class="ink-list">
+        <li>Suppose you have a web application that needs Python 3.10 and MySQL database.</li>
+        <li><strong class="ink-label">Without containers:</strong> You must install Python, MySQL, and other dependencies manually on each system.</li>
+        <li><strong class="ink-label">With containers:</strong> You package everything into a container and run it anywhere - it works exactly the same on all machines.</li>
+      </ul>
+
+      <p class="ink-blue summary-para">
+        Containers are a modern way to package and deploy applications efficiently. They are lightweight, portable, and
+        consistent, making them ideal for development, testing, and cloud environments. Containers allow applications to
+        run anywhere reliably, using minimal resources, and without compatibility issues.
+      </p>
+    </article>
+
+    <!-- SECTION 1.6: PAGES 20-22 -->
+    <article id="sec-1-6" class="notebook-page note-section" data-section="1.6 PYQ (Previous Year Question)">
+      <div class="page-meta">1.6 • Pages 20 – 22</div>
+      <h2 class="section-heading">◀ PYQ (Previous Year Question) ▶</h2>
+
+      <p class="qa-question"><strong class="ink-label">Q. Compare IAAS, PAAS, and SAAS service models.</strong></p>
+      <p class="qa-ans"><strong class="ink-label">Ans:-</strong></p>
+
+      <ol class="ink-ordered">
+        <li>
+          <strong class="ink-label">Infrastructure as a Service (IaaS)</strong>
+          <ul class="ink-list">
+            <li>Provides fundamental IT resources such as virtual machines, storage, and networking over the internet.</li>
+            <li><strong class="ink-label">User Control:</strong> Users manage applications, operating systems, and data, while the provider manages physical infrastructure.</li>
+            <li><strong class="ink-label">Examples:</strong> Amazon Web Services (AWS EC2), Microsoft Azure VM, Google Compute Engine.</li>
+            <li><strong class="ink-label">Use Case:</strong> Suitable for organizations that want complete control over infrastructure without purchasing hardware.</li>
+          </ul>
+        </li>
+        <li>
+          <strong class="ink-label">Platform as a Service (PaaS)</strong>
+          <ul class="ink-list">
+            <li>Provides a complete development and deployment environment for building applications.</li>
+            <li><strong class="ink-label">User Control:</strong> Developers manage applications, while the provider manages operating systems, middleware, and infrastructure.</li>
+            <li><strong class="ink-label">Examples:</strong> Google App Engine, Microsoft Azure App Services, Heroku.</li>
+            <li><strong class="ink-label">Use Case:</strong> Ideal for developers who want to focus on coding without worrying about hardware or software setup.</li>
+          </ul>
+        </li>
+        <li>
+          <strong class="ink-label">Software as a Service (SaaS)</strong>
+          <ul class="ink-list">
+            <li>Provides ready-to-use software applications over the internet on a subscription or pay-per-use basis.</li>
+            <li><strong class="ink-label">User Control:</strong> Users only use the application; everything else is managed by the provider.</li>
+            <li><strong class="ink-label">Examples:</strong> Gmail, Microsoft Office 365, Google Docs, Dropbox.</li>
+            <li><strong class="ink-label">Use Case:</strong> Best for end-users who want quick access to applications without installation or maintenance.</li>
+          </ul>
+        </li>
+      </ol>
+
+      <h3 class="ink-label">Key Features:</h3>
+      <ul class="ink-list">
+        <li>On-demand service (resources available instantly).</li>
+        <li>Pay-as-you-go pricing (cost depends on usage).</li>
+        <li>Scalability &amp; elasticity (scale resources up/down easily).</li>
+        <li>Multi-tenancy (shared resources with isolation).</li>
+        <li>Accessibility (access from anywhere via internet).</li>
+      </ul>
+
+      <h3 class="ink-label">Advantages / Applications:</h3>
+      <ul class="ink-list">
+        <li>Reduced cost of hardware and maintenance.</li>
+        <li>Faster deployment of apps and services.</li>
+        <li>Global reach and availability.</li>
+        <li>Supports innovation with quick testing and prototyping.</li>
+      </ul>
+
+      <h3 class="ink-label">Comparison Table (IaaS vs PaaS vs SaaS):</h3>
+      <div class="table-wrap">
+        <table class="notes-table">
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>IaaS</th>
+              <th>PaaS</th>
+              <th>SaaS</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Definition</strong></td>
+              <td>Provides virtualized hardware and infrastructure</td>
+              <td>Provides a platform to develop and deploy applications</td>
+              <td>Provides ready-to-use software over the internet</td>
+            </tr>
+            <tr>
+              <td><strong>User Control</strong></td>
+              <td>High (manage apps, OS, runtime, data)</td>
+              <td>Medium (manage apps and data only)</td>
+              <td>Low (manage only data/settings)</td>
+            </tr>
+            <tr>
+              <td><strong>Provider Control</strong></td>
+              <td>Low (manages hardware, storage, networking)</td>
+              <td>Medium (manages infrastructure, OS, runtime)</td>
+              <td>High (manages everything)</td>
+            </tr>
+            <tr>
+              <td><strong>Scalability</strong></td>
+              <td>High (add/remove virtual machines and storage)</td>
+              <td>High (platform scales automatically)</td>
+              <td>Limited (depends on provider)</td>
+            </tr>
+            <tr>
+              <td><strong>Maintenance</strong></td>
+              <td>User responsible for OS and apps</td>
+              <td>Provider manages infrastructure, user manages apps</td>
+              <td>Provider manages everything</td>
+            </tr>
+            <tr>
+              <td><strong>Example</strong></td>
+              <td>AWS EC2, Azure VMs</td>
+              <td>Google App Engine, Azure App Service</td>
+              <td>Gmail, Google Docs, Salesforce</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="ink-label">Summary:</h3>
+      <ul class="ink-list">
+        <li><strong class="ink-label">IaaS</strong> is ideal for organizations that need full control over infrastructure.</li>
+        <li><strong class="ink-label">PaaS</strong> is suitable for developers who want to focus on coding and deployment without worrying about servers.</li>
+        <li><strong class="ink-label">SaaS</strong> is perfect for end-users who need ready-to-use applications with minimal setup.</li>
+      </ul>
+    </article>
+  </main>
+
+  <button id="backToTopBtn" class="back-to-top" type="button" title="Back to Top" aria-label="Back to Top">
+    ↑ Top
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

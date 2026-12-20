@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Business Statistics — Notes PDF Viewer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-group">
+      <button id="toggleSidebarBtn" class="btn" type="button" title="Toggle Pages Sidebar">☰ Pages</button>
+      <span class="doc-title">Business Statistics Notes <small>(42 Pages)</small></span>
+    </div>
+
+    <div class="topbar-group">
+      <button id="prevPageBtn" class="btn" type="button" title="Previous Page (←)">◀</button>
+      <label class="page-jump">
+        Page
+        <input id="pageInput" type="number" min="1" max="42" value="1" aria-label="Page number" />
+        / <span id="totalPages">42</span>
+      </label>
+      <button id="nextPageBtn" class="btn" type="button" title="Next Page (→)">▶</button>
+    </div>
+
+    <div class="topbar-group">
+      <button id="zoomOutBtn" class="btn" type="button" title="Zoom Out">−</button>
+      <span id="zoomLabel" class="zoom-label">100%</span>
+      <button id="zoomInBtn" class="btn" type="button" title="Zoom In">+</button>
+      <button id="fitWidthBtn" class="btn" type="button" title="Reset Zoom">Fit</button>
+    </div>
+
+    <div class="topbar-group">
+      <button id="viewModeBtn" class="btn" type="button" title="Switch between Scroll and Single Page">Single Page</button>
+      <button id="enhanceBtn" class="btn" type="button" title="Boost Contrast & Readability">Enhance</button>
+      <button id="rawPdfBtn" class="btn" type="button" title="Toggle Embedded PDF">Raw PDF</button>
+      <button id="bookmarkBtn" class="btn" type="button" title="Bookmark Current Page">☆ Bookmark</button>
+      <button id="themeBtn" class="btn" type="button" title="Toggle Light/Dark Mode">Light</button>
+    </div>
+  </header>
+
+  <div class="workspace">
+    <aside id="sidebar" class="sidebar" aria-label="Page Thumbnails">
+      <div class="sidebar-tabs">
+        <button id="tabAllBtn" class="tab-btn active" type="button">All (42)</button>
+        <button id="tabBookmarksBtn" class="tab-btn" type="button">Bookmarks (0)</button>
+      </div>
+      <div id="thumbList" class="thumb-list"></div>
+    </aside>
+
+    <main id="readerArea" class="reader-area">
+      <div id="pagesContainer" class="pages-container"></div>
+      <iframe id="rawPdfFrame" class="raw-pdf-frame hidden" src="../notes.pdf" title="notes.pdf"></iframe>
+    </main>
+
+    <aside class="notes-panel" aria-label="Page Study Notes">
+      <div class="notes-header">
+        <strong>Page <span id="notePageNum">1</span> Notes</strong>
+        <span id="saveStatus" class="save-status">Saved</span>
+      </div>
+      <textarea
+        id="pageNotesInput"
+        placeholder="Write your own summary, formulas, or exam reminders for this page..."
+      ></textarea>
+      <a class="download-pdf-link" href="../notes.pdf" target="_blank" rel="noopener">
+        Open / Download notes.pdf ↗
+      </a>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
