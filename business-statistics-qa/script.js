@@ -1,5 +1,6 @@
 const cards = Array.from(document.querySelectorAll(".qa-card"));
 const pills = Array.from(document.querySelectorAll(".pill"));
+const paperPills = Array.from(document.querySelectorAll(".paper-pill"));
 const searchInput = document.getElementById("searchInput");
 const toggleAllAnsBtn = document.getElementById("toggleAllAnsBtn");
 const themeBtn = document.getElementById("themeBtn");
@@ -7,6 +8,7 @@ const printBtn = document.getElementById("printBtn");
 const progressBadge = document.getElementById("progressBadge");
 
 let activeGroup = "all";
+let activePaper = "all";
 let allHidden = true;
 let revisedSet = new Set(JSON.parse(localStorage.getItem("bst-revised") || "[]"));
 
@@ -53,11 +55,21 @@ updateProgress();
 function applyFilters() {
   const query = searchInput.value.trim().toLowerCase();
   cards.forEach((card) => {
+    const paperMatch = activePaper === "all" || card.dataset.paper === activePaper;
     const groupMatch = activeGroup === "all" || card.dataset.group === activeGroup;
     const textMatch = !query || card.textContent.toLowerCase().includes(query);
-    card.classList.toggle("hidden", !(groupMatch && textMatch));
+    card.classList.toggle("hidden", !(paperMatch && groupMatch && textMatch));
   });
 }
+
+paperPills.forEach((pill) => {
+  pill.addEventListener("click", () => {
+    paperPills.forEach((p) => p.classList.remove("active"));
+    pill.classList.add("active");
+    activePaper = pill.dataset.paper;
+    applyFilters();
+  });
+});
 
 pills.forEach((pill) => {
   pill.addEventListener("click", () => {

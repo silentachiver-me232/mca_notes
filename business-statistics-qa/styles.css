@@ -138,7 +138,8 @@ body {
   gap: 0.4rem;
 }
 
-.pill {
+.pill,
+.paper-pill {
   padding: 0.3rem 0.8rem;
   border: 1px solid var(--border);
   border-radius: 999px;
@@ -149,13 +150,15 @@ body {
   cursor: pointer;
 }
 
-.pill.active {
+.pill.active,
+.paper-pill.active {
   background: var(--ink-blue);
   color: #ffffff;
   border-color: var(--ink-blue);
 }
 
-body.dark-mode .pill.active {
+body.dark-mode .pill.active,
+body.dark-mode .paper-pill.active {
   color: #0f172a;
 }
 
