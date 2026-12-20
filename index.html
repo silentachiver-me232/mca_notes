@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>F.Y. M.C.A. Study Notes</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+    .wrap {
+      max-width: 720px;
+      width: 100%;
+    }
+    h1 {
+      margin: 0 0 0.4rem;
+      font-size: 1.75rem;
+    }
+    .subtitle {
+      margin: 0 0 1.75rem;
+      color: var(--muted);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      display: block;
+      text-decoration: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      color: inherit;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+    .card h2 {
+      margin: 0 0 0.4rem;
+      font-size: 1.15rem;
+    }
+    .card p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>F.Y. M.C.A. (Management) — Study Notes</h1>
+    <p class="subtitle">Select a subject below to open the interactive notes:</p>
+
+    <div class="grid">
+      <a class="card" href="./business-statistics-qa/index.html">
+        <span class="tag">BST 504 MJ • Solved PYQ [6651]-54</span>
+        <h2>Business Statistics (Q&amp;A)</h2>
+        <p>20 solved questions with hidden-by-default answers, formulas, tables, and diagrams.</p>
+      </a>
+
+      <a class="card" href="./cloud-notes/index.html">
+        <span class="tag">Unit 1 • 22 Pages</span>
+        <h2>Fundamentals of Cloud Computing</h2>
+        <p>Notebook-styled notes covering Cloud, Cluster, Grid, Docker, Containers, and PYQ.</p>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
